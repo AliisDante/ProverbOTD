@@ -4,6 +4,12 @@ plugins {
     alias(libs.plugins.google.devtools.ksp)
 }
 
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
 android {
     namespace = "com.lokewt.potd"
     compileSdk {
@@ -16,8 +22,8 @@ android {
         applicationId = "com.lokewt.potd"
         minSdk = 26
         targetSdk = 37
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 3
+        versionName = "0.1.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
