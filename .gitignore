@@ -1,8 +1,7 @@
 # Gradle files
 .gradle/
-build/
 .kotlin/
-/build
+build/
 
 # Local config
 local.properties
@@ -14,7 +13,7 @@ local.properties
 /.idea/workspace.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
-.idea/
+/.idea/
 misc.xml
 deploymentTargetDropDown.xml
 render.experimental.xml
@@ -31,9 +30,6 @@ render.experimental.xml
 *.aab
 *.apk
 output-metadata.json
-
-# Other Local Config
-.kilo/
 
 # Do not upload restricted ip content
 /restricted_ip/
